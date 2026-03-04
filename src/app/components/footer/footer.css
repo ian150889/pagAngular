@@ -1,0 +1,133 @@
+/* ESTILO FOOTER HACKER */
+.footer-hacker {
+    background-color: #0a0a0a; /* Negro casi total */
+    padding: 60px 0 20px 0;
+    border-top: 2px solid #00ff88; /* Línea superior verde neón */
+    color: #e0e0e0;
+    font-family: 'Courier New', Courier, monospace; /* Toque tipo terminal */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 30px;
+}
+
+/* Logo Estilo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-logo {
+    width: 50px; /* Ajusta según tu logo */
+    height: auto;
+    filter: drop-shadow(0 0 5px #00ff88); /* Resplandor verde al logo */
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+.highlight {
+    color: #00ff88;
+}
+
+.footer-tagline {
+    font-size: 0.9rem;
+    color: #888;
+    line-height: 1.5;
+}
+
+/* Enlaces */
+.footer-section h4 {
+    color: #00ff88;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #00ff88;
+    padding-left: 10px; /* Efecto de desplazamiento */
+}
+
+/* Redes Sociales */
+.redes-hacker {
+    display: flex;
+    gap: 20px;
+}
+
+.redes-hacker a {
+    font-size: 1.5rem;
+    color: #fff;
+    transition: 0.4s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #333;
+    border-radius: 50%;
+}
+
+.redes-hacker a:hover {
+    color: #0a0a0a;
+    background-color: #00ff88;
+    box-shadow: 0 0 15px #00ff88;
+    border-color: #00ff88;
+    transform: translateY(-5px);
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.terminal-text {
+    margin-top: 10px;
+}
+
+.online {
+    color: #00ff88;
+    font-weight: bold;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}

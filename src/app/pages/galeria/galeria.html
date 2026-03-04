@@ -1,0 +1,26 @@
+<section id="galeria">
+    <h3 class="titulo-seccion">Misiones Fotográficas</h3>
+    <div class="fila">
+        <div class="tarjeta-galeria" *ngFor="let proyecto of dataBas" (click)="abrirAlbum(proyecto)">
+            <div class="contenedor-foto">
+                <img [src]="proyecto.imagenes[0]?.url" [alt]="proyecto.imagenes[0]?.sitio">
+            </div>
+            <h4>{{ proyecto.nombre }}</h4>
+            <p>{{ proyecto.descripcion }}</p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" *ngIf="albumSeleccionado">
+        <div class="modal-contenido">
+            <button class="boton-cerrar" (click)="cerrarAlbum()">X</button>
+            <h2>{{ albumSeleccionado.categoria }}</h2>
+            
+            <div class="grid-imagenes">
+                <div class="foto-item" *ngFor="let img of albumSeleccionado.imagenes">
+                    <img [src]="img.url" [alt]="img.sitio">
+                    <span>{{ img.sitio }} ({{ img.anio }})</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

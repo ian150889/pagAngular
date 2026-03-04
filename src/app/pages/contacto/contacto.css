@@ -1,0 +1,88 @@
+/* CONTACTO - MODO HACKER */
+#contacto {
+    padding: 100px 15px;
+    /* Fondo negro con un sutil degradado oscuro y tu imagen de fondo */
+    background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(20, 20, 20, 0.9)), url("/img/fondo-contacto.webp");
+    background-size: cover;
+    background-position: center;
+    color: #00ff88; /* Verde neón para el texto general */
+}
+
+#contacto .titulo-seccion {
+    text-align: center;
+    font-size: 28px; /* Un poco más grande para que resalte */
+    text-transform: uppercase;
+    color: #00ff88; /* Verde neón */
+    text-decoration: underline;
+    text-decoration-color: #00ff88;
+    text-decoration-thickness: 3px;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+}
+
+#contacto .contenedor-form {
+    max-width: 800px; /* Un poco más angosto se ve más elegante */
+    margin: auto;
+}
+
+#contacto .contenedor-form .fila {
+    margin-bottom: 20px;
+}
+
+#contacto .contenedor-form .mitad {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Estilo para los Inputs y Textarea */
+#contacto .contenedor-form input,
+#contacto .contenedor-form textarea {
+    padding: 15px 20px;
+    border-radius: 8px; /* Bordes menos redondeados para verse más técnico */
+    border: 1px solid #00ff88; /* Borde verde */
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo negro translúcido */
+    color: #ffffff;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Efecto Focus cuando escribes */
+#contacto .contenedor-form input:focus,
+#contacto .contenedor-form textarea:focus {
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+    border-color: #fff;
+}
+
+#contacto .contenedor-form .mitad input {
+    width: 48%;
+}
+
+#contacto .contenedor-form .input-full {
+    width: 100%;
+}
+
+/* Botón de Enviar Estilo Terminal */
+#contacto .btn-enviar {
+    display: block;
+    margin: auto;
+    cursor: pointer;
+    background-color: transparent;
+    color: #00ff88;
+    border: 2px solid #00ff88;
+    padding: 12px 30px !important;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: .4s;
+    border-radius: 5px;
+}
+
+#contacto .btn-enviar:hover {
+    background-color: #00ff88; /* Se llena de verde */
+    color: #000; /* Texto negro al pasar el mouse */
+    box-shadow: 0 0 20px #00ff88;
+}
+
+/* Placeholder en verde oscuro */
+::placeholder {
+    color: rgba(0, 255, 136, 0.5);
+}
